@@ -4,7 +4,7 @@
 
 Sou desenvolvedor mobile em Curitiba. Faço apps para iOS e macOS, e também trabalho com Flutter. Gosto de pegar uma ideia do primeiro protótipo até a publicação e de cuidar dos detalhes da interface: animação, acessibilidade e o que acontece depois de cada toque.
 
-Concluí a **Apple Developer Academy na PUCPR** em 2026. Na **01 Tecnologia**, desenvolvo agentes de IA e automações que se integram a aplicativos e sistemas.
+Concluí a **Apple Developer Academy na PUCPR** em 2026. No meu trabalho, desenvolvo agentes de IA e automações que se integram a aplicativos e sistemas.
 
 ## Projetos em destaque
 
