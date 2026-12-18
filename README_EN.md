@@ -4,7 +4,7 @@
 
 I'm a mobile developer based in Curitiba, Brazil. I build apps for iOS and macOS, and I also work with Flutter. I like taking an idea from the first prototype to release and getting the small things right: animation, accessibility, and what happens after each tap.
 
-I completed the **Apple Developer Academy at PUCPR** in 2026. At **01 Tecnologia**, I develop AI agents and automations that integrate with apps and other systems.
+I completed the **Apple Developer Academy at PUCPR** in 2026. In my work, I develop AI agents and automations that integrate with apps and other systems.
 
 ## Featured projects
 
